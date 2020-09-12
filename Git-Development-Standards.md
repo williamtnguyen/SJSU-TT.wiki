@@ -93,7 +93,7 @@ The commit title `<type>` is required. For full-stack projects like this, `<type
   </tbody>
 </table>
 
-If a lot of `misc` types beging showing up in a project, it's a sign that a new `<type>` should be added to this list.
+If a lot of `misc` types begin showing up in a project, it's a sign that a new `<type>` should be added to this list.
 #### `<scope>`
 The commit title `<scope>` is optional, but recommended as a project grows larger. Scopes are determined per project. Before being included in a commit, a scope _must_ be defined in the list of project scopes. This list should live in the project's _README.md_.
 For full-stack projects like this one, this is a good starting point:
