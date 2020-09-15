@@ -8,6 +8,7 @@ Gatsby takes our React code and turns it into static HTML, meaning the whole sit
   - All dynamic pages are in the `portal_pages` folder
   - The routing for the dynamic side of things is in the `portal.jsx` file
 - Anything that is reused in multiple pages can be found in [`frontend/src/components`](https://github.com/williamtnguyen/SJSU-TT-v3/tree/master/frontend/src/components)
+- _To be added_: Redux portion
 
 ## Backend: Express Server
 - The main file is in the root directory, [`server.js`](https://github.com/williamtnguyen/SJSU-TT-v3/blob/master/server.js)
